@@ -2,6 +2,7 @@
 
 <p align="center">
 <a href="#hareketli-kadranlar"><b>Kadranlar</b></a> ·
+<a href="#kadranları-yükleyen-uygulama-saat-köprüsü"><b>Uygulama</b></a> ·
 <a href="#nasıl-yüklenir"><b>Nasıl yüklenir</b></a> ·
 <a href="#sık-sorulanlar"><b>Sık sorulanlar</b></a> ·
 <a href="https://github.com/brkyyrr/watch-gt5-kadranlari/releases/latest/download/kadranlar.zip"><b>⬇ Hepsini indir (zip)</b></a> ·
@@ -20,11 +21,19 @@ Huawei Watch GT 5 (46 mm) için hazırlanmış, yazıları Türkçe on iki kadra
 |:---:|---|---|
 | ⌚ | **Huawei Watch GT 5, 46 mm** | Kadranlar bu saatte denendi |
 | 🔢 | **HarmonyOS 6.0** | Saatte **Ayarlar → Hakkında**. 6.1 ve sonrasında saat bu kadranları reddedebilir |
-| 📱 | **Android telefon ve Gadgetbridge** | Saati Huawei Health yerine yöneten ücretsiz, açık kaynaklı uygulama |
+| 📱 | **Android telefon ve Gadgetbridge ya da Saat Köprüsü** | Saati Huawei Health yerine yöneten ücretsiz, açık kaynaklı uygulamalar |
 
 > **Önemli:** Bu kadranlar Huawei Health'in mağazasında yok. Kurmak için saatin **Gadgetbridge**'e bağlı olması gerekir. Henüz bağlı değilse önce [şu bölüme](#gadgetbridgei-hiç-kullanmadım) bak.
 
-> **Daha kolay yolu:** Kadranları resimleriyle gösteren kendi uygulamam [Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu) da bunları yükler. Gadgetbridge'in Watch GT 5 için sadeleştirilmiş, internet izni olmayan Türkçe halidir.
+## Kadranları yükleyen uygulama: Saat Köprüsü
+
+<a href="https://github.com/brkyyrr/saat-koprusu"><img src="https://raw.githubusercontent.com/brkyyrr/saat-koprusu/main/onizleme/kapak.png" alt="Saat Köprüsü uygulaması: kadran listesi, günün özeti ve kadran ayrıntısı"></a>
+
+Bu kadranları Gadgetbridge ile de yükleyebilirsin. Watch GT 5 için hazırladığım **[Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu)** ise saatindeki kadranları resimleriyle gösterir, tek dokunuşla değiştirir; bildirimleri ve hava durumunu da saate taşır.
+
+- Türkçe ve İngilizce, ücretsiz, kodu açık
+- İnternet izni yok. Yaptığım testler ve bulduklarım: [güvenlik raporu](https://github.com/brkyyrr/saat-koprusu/blob/main/GUVENLIK.md)
+- [⬇ Uygulamayı indir](https://github.com/brkyyrr/saat-koprusu/releases/latest)
 
 ## Hareketli kadranlar
 

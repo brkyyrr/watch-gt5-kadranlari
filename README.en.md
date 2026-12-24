@@ -2,6 +2,7 @@
 
 <p align="center">
 <a href="#animated-faces"><b>Faces</b></a> ·
+<a href="#the-app-that-installs-them-saat-köprüsü"><b>App</b></a> ·
 <a href="#how-to-install"><b>How to install</b></a> ·
 <a href="#questions"><b>Questions</b></a> ·
 <a href="https://github.com/brkyyrr/watch-gt5-kadranlari/releases/latest/download/faces-en.zip"><b>⬇ Download all (zip)</b></a> ·
@@ -21,7 +22,15 @@ Twelve watch faces for the Huawei Watch GT 5 (46 mm), with day names, month name
 > [!IMPORTANT]
 > These faces are not in the Huawei Health store. Your watch has to be connected to **Gadgetbridge**. If it isn't yet, [start here](#new-to-gadgetbridge).
 
-> **Another option:** my own app [Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu/blob/main/README.en.md) installs these faces too and shows them as pictures. It is a simplified Gadgetbridge for the Watch GT 5 with no internet permission. Its screens are in Turkish.
+## The app that installs them: Saat Köprüsü
+
+<a href="https://github.com/brkyyrr/saat-koprusu/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/brkyyrr/saat-koprusu/main/onizleme/kapak_en.png" alt="The Saat Köprüsü app: watch face list, today's summary and face details"></a>
+
+You can install these faces with Gadgetbridge. My own app for the Watch GT 5, **[Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu/blob/main/README.en.md)** ("Watch Bridge"), also shows the faces on your watch as pictures and switches them with one tap. It brings notifications and weather to the watch too.
+
+- In English and Turkish, free and open source
+- No internet permission. What I tested and what I found: [security report](https://github.com/brkyyrr/saat-koprusu/blob/main/SECURITY.md)
+- [⬇ Download the app](https://github.com/brkyyrr/saat-koprusu/releases/latest)
 
 ## Animated faces
 
