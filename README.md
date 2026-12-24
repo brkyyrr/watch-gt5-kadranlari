@@ -20,21 +20,22 @@ Huawei Watch GT 5 (46 mm) için hazırlanmış, yazıları Türkçe on iki kadra
 | 🔢 | **HarmonyOS 6.0** | Saatte **Ayarlar → Hakkında**. 6.1 ve sonrasında saat bu kadranları reddedebilir |
 | 📱 | **Android telefon ve Gadgetbridge** | Saati Huawei Health yerine yöneten ücretsiz, açık kaynaklı uygulama |
 
-> [!IMPORTANT]
-> Bu kadranlar Huawei Health'in mağazasında yok. Kurmak için saatin **Gadgetbridge**'e bağlı olması gerekir. Henüz bağlı değilse önce [şu bölüme](#gadgetbridgei-hiç-kullanmadım) bak.
+> **Önemli:** Bu kadranlar Huawei Health'in mağazasında yok. Kurmak için saatin **Gadgetbridge**'e bağlı olması gerekir. Henüz bağlı değilse önce [şu bölüme](#gadgetbridgei-hiç-kullanmadım) bak.
 
 ## Hareketli kadranlar
 
 <table>
 <tr>
-<td align="center" width="33%" valign="top"><img src="onizleme/meridyen.webp" width="230" alt="Meridyen"><br><b>Meridyen</b><br><sub>Dünya haritası ve 24 şehrin saat farkı. Şehir ışıkları sırayla yanar, uydu dakikada bir tur atar.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/meridyen.hwt"><b>⬇ İndir</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/kasif.webp" width="230" alt="Kâşif"><br><b>Kâşif</b><br><sub>Süzülen astronot, halkalı gezegen, kuyruklu yıldız. Saniyeyi çevrede dönen roket gösterir.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kasif.hwt"><b>⬇ İndir</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/girdap.webp" width="230" alt="Girdap"><br><b>Girdap</b><br><sub>Kızıl galaksi dakikada bir tur döner. Hem rakamlı hem ibreli saat.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/girdap.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/meridyen.webp" width="260" alt="Meridyen"><br><b>Meridyen</b><br><sub>Dünya haritası ve 24 şehrin saat farkı. Şehir ışıkları sırayla yanar, uydu dakikada bir tur atar.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/meridyen.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/kasif.webp" width="260" alt="Kâşif"><br><b>Kâşif</b><br><sub>Süzülen astronot, halkalı gezegen, kuyruklu yıldız. Saniyeyi çevrede dönen roket gösterir.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kasif.hwt"><b>⬇ İndir</b></a></td>
 </tr>
 <tr>
-<td align="center" width="33%" valign="top"><img src="onizleme/safak.webp" width="230" alt="Şafak"><br><b>Şafak</b><br><sub>Karlı dağda gün doğumu. Göl parıldar, kuşlar geçer.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/safak.hwt"><b>⬇ İndir</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/nabiz.webp" width="230" alt="Nabız"><br><b>Nabız</b><br><sub>Atan kristal kalp ve akan nabız çizgisi. Nabzın ortada büyük yazar.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/nabiz.hwt"><b>⬇ İndir</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/poyraz.webp" width="230" alt="Poyraz"><br><b>Poyraz</b><br><sub>On iki kenarlı çerçeve, geniş ibreler ve esen rüzgâr.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/poyraz.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/girdap.webp" width="260" alt="Girdap"><br><b>Girdap</b><br><sub>Kızıl galaksi dakikada bir tur döner. Hem rakamlı hem ibreli saat.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/girdap.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/safak.webp" width="260" alt="Şafak"><br><b>Şafak</b><br><sub>Karlı dağda gün doğumu. Göl parıldar, kuşlar geçer.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/safak.hwt"><b>⬇ İndir</b></a></td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top"><img src="onizleme/nabiz.webp" width="260" alt="Nabız"><br><b>Nabız</b><br><sub>Atan kristal kalp ve akan nabız çizgisi. Ölçülen nabzın altta büyük yazar.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/nabiz.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/poyraz.webp" width="260" alt="Poyraz"><br><b>Poyraz</b><br><sub>On iki kenarlı çerçeve, geniş ibreler ve esen rüzgâr.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/poyraz.hwt"><b>⬇ İndir</b></a></td>
 </tr>
 </table>
 
@@ -44,14 +45,16 @@ Görseller hareketin nasıl olduğunu gösterir; saatte görüntü saniyede bir 
 
 <table>
 <tr>
-<td align="center" width="33%" valign="top"><img src="onizleme/pilot.png" width="230" alt="Pilot"><br><b>Pilot</b><br><sub>İbreli, sade, kolay okunur</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/pilot.hwt"><b>⬇ İndir</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/saha.png" width="230" alt="Saha"><br><b>Saha</b><br><sub>Kalın rakam, haki şerit</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/saha.hwt"><b>⬇ İndir</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/yorunge.png" width="230" alt="Yörünge"><br><b>Yörünge</b><br><sub>Gezegen ufku, dönen uydu</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/yorunge.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/pilot.png" width="260" alt="Pilot"><br><b>Pilot</b><br><sub>İbreli, sade, kolay okunur</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/pilot.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/saha.png" width="260" alt="Saha"><br><b>Saha</b><br><sub>Kalın rakam, haki şerit</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/saha.hwt"><b>⬇ İndir</b></a></td>
 </tr>
 <tr>
-<td align="center" width="33%" valign="top"><img src="onizleme/kokpit.png" width="230" alt="Kokpit"><br><b>Kokpit</b><br><sub>Üç göstergeli, bol bilgili</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kokpit.hwt"><b>⬇ İndir</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/kokpit_gece.png" width="230" alt="Kokpit Gece"><br><b>Kokpit Gece</b><br><sub>Kokpit'in göz yormayan tonları</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kokpit_gece.hwt"><b>⬇ İndir</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/kobalt_blok.png" width="230" alt="Kobalt Blok"><br><b>Kobalt Blok</b><br><sub>Dev rakamlar, mavi blok</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kobalt_blok.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/yorunge.png" width="260" alt="Yörünge"><br><b>Yörünge</b><br><sub>Gezegen ufku, dönen uydu</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/yorunge.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/kokpit.png" width="260" alt="Kokpit"><br><b>Kokpit</b><br><sub>Üç göstergeli, bol bilgili</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kokpit.hwt"><b>⬇ İndir</b></a></td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top"><img src="onizleme/kokpit_gece.png" width="260" alt="Kokpit Gece"><br><b>Kokpit Gece</b><br><sub>Kokpit'in göz yormayan tonları</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kokpit_gece.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/kobalt_blok.png" width="260" alt="Kobalt Blok"><br><b>Kobalt Blok</b><br><sub>Dev rakamlar, mavi blok</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kobalt_blok.hwt"><b>⬇ İndir</b></a></td>
 </tr>
 </table>
 
@@ -65,7 +68,7 @@ Kolunu indirdiğinde ekran kapanmıyorsa kadranlar pili ve gözü yormayan, kıs
 
 ![Dört adım: kadranı indir, Gadgetbridge'de Uygulama Yöneticisi'ni aç, Kur'a dokun, saatte ekrana uzun basıp kadranı seç](onizleme/adimlar.png)
 
-1. **İndir.** Bu sayfayı telefonunda aç ve beğendiğin kadranın altındaki **İndir**'e dokun. Telefonuna `girdap.hwt` gibi bir dosya iner.
+1. **İndir.** Bu sayfayı telefonunda aç ve beğendiğin kadranın altındaki **İndir**'e dokun. Telefonuna `girdap.hwt` gibi bir dosya iner. Zip'i indirdiysen önce aç, kadranları tek tek kur.
 2. **Uygulama Yöneticisi'ni aç.** Gadgetbridge'de saatinin bağlı olduğunu gör, altındaki **Uygulama Yöneticisi** simgesine dokun.
 3. **Kur.** Sağ alttaki **Kur** düğmesine dokun, indirdiğin dosyayı seç. Kadranın resmi gelince bir kez daha **Kur**'a dokun. Çoğu kadran 10-15 saniyede geçer, bazen bir iki dakika sürer; bu sırada telefonu saatten uzaklaştırma.
 4. **Saatte seç.** Saatin ekranına uzun bas, yana kaydırıp yeni kadranı bul ve dokun.
@@ -85,8 +88,7 @@ Kolunu indirdiğinde ekran kapanmıyorsa kadranlar pili ve gözü yormayan, kıs
    - **Sıfırlayarak:** Saati fabrika ayarlarına döndürüp yeni saat gibi eklersin. Saatteki veriler silinir.
 3. Ayrıntılı adımlar için [Gadgetbridge'in Huawei eşleştirme rehberini](https://gadgetbridge.org/basics/pairing/huawei-honor-pairing/) (İngilizce) izle.
 
-> [!WARNING]
-> 17 haneli numara hesabına aittir. Kimseyle paylaşma, burada açtığın bir konuya da yazma.
+> **Dikkat:** 17 haneli numara hesabına aittir. Kimseyle paylaşma, burada açtığın bir konuya da yazma.
 
 ## Sık sorulanlar
 

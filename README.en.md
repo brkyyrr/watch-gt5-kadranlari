@@ -25,14 +25,16 @@ Twelve watch faces for the Huawei Watch GT 5 (46 mm). Text on the watch, such as
 
 <table>
 <tr>
-<td align="center" width="33%" valign="top"><img src="onizleme/meridyen.webp" width="230" alt="Meridyen"><br><b>Meridyen</b><br><sub>World map with time offsets for 24 cities. City lights glow in turn and a satellite circles once a minute.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/meridyen.hwt"><b>⬇ Download</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/kasif.webp" width="230" alt="Kâşif"><br><b>Kâşif</b><br><sub>A drifting astronaut, a ringed planet and a comet. The rocket on the rim shows the seconds.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kasif.hwt"><b>⬇ Download</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/girdap.webp" width="230" alt="Girdap"><br><b>Girdap</b><br><sub>A red galaxy that turns once a minute, with both digital and analog time.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/girdap.hwt"><b>⬇ Download</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/meridyen.webp" width="260" alt="Meridyen"><br><b>Meridyen</b><br><sub>World map with time offsets for 24 cities. City lights glow in turn and a satellite circles once a minute.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/meridyen.hwt"><b>⬇ Download</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/kasif.webp" width="260" alt="Kâşif"><br><b>Kâşif</b><br><sub>A drifting astronaut, a ringed planet and a comet. The rocket on the rim shows the seconds.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kasif.hwt"><b>⬇ Download</b></a></td>
 </tr>
 <tr>
-<td align="center" width="33%" valign="top"><img src="onizleme/safak.webp" width="230" alt="Şafak"><br><b>Şafak</b><br><sub>Sunrise behind a snowy mountain. The lake shimmers and birds fly past.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/safak.hwt"><b>⬇ Download</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/nabiz.webp" width="230" alt="Nabız"><br><b>Nabız</b><br><sub>A beating crystal heart and a moving pulse line, with your heart rate in large digits.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/nabiz.hwt"><b>⬇ Download</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/poyraz.webp" width="230" alt="Poyraz"><br><b>Poyraz</b><br><sub>A twelve-sided bezel, wide hands and drifting wind.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/poyraz.hwt"><b>⬇ Download</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/girdap.webp" width="260" alt="Girdap"><br><b>Girdap</b><br><sub>A red galaxy that turns once a minute, with both digital and analog time.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/girdap.hwt"><b>⬇ Download</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/safak.webp" width="260" alt="Şafak"><br><b>Şafak</b><br><sub>Sunrise behind a snowy mountain. The lake shimmers and birds fly past.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/safak.hwt"><b>⬇ Download</b></a></td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top"><img src="onizleme/nabiz.webp" width="260" alt="Nabız"><br><b>Nabız</b><br><sub>A beating crystal heart and a moving pulse line, with your measured heart rate in large digits.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/nabiz.hwt"><b>⬇ Download</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/poyraz.webp" width="260" alt="Poyraz"><br><b>Poyraz</b><br><sub>A twelve-sided bezel, wide hands and drifting wind.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/poyraz.hwt"><b>⬇ Download</b></a></td>
 </tr>
 </table>
 
@@ -42,14 +44,16 @@ On the watch the picture moves one step per second, not as smooth video.
 
 <table>
 <tr>
-<td align="center" width="33%" valign="top"><img src="onizleme/pilot.png" width="230" alt="Pilot"><br><b>Pilot</b><br><sub>Analog, plain, easy to read</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/pilot.hwt"><b>⬇ Download</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/saha.png" width="230" alt="Saha"><br><b>Saha</b><br><sub>Bold digits on a khaki band</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/saha.hwt"><b>⬇ Download</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/yorunge.png" width="230" alt="Yörünge"><br><b>Yörünge</b><br><sub>Planet horizon with an orbiting moon</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/yorunge.hwt"><b>⬇ Download</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/pilot.png" width="260" alt="Pilot"><br><b>Pilot</b><br><sub>Analog, plain, easy to read</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/pilot.hwt"><b>⬇ Download</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/saha.png" width="260" alt="Saha"><br><b>Saha</b><br><sub>Bold digits on a khaki band</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/saha.hwt"><b>⬇ Download</b></a></td>
 </tr>
 <tr>
-<td align="center" width="33%" valign="top"><img src="onizleme/kokpit.png" width="230" alt="Kokpit"><br><b>Kokpit</b><br><sub>Three gauges, lots of data</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kokpit.hwt"><b>⬇ Download</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/kokpit_gece.png" width="230" alt="Kokpit Gece"><br><b>Kokpit Gece</b><br><sub>Kokpit in softer night tones</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kokpit_gece.hwt"><b>⬇ Download</b></a></td>
-<td align="center" width="33%" valign="top"><img src="onizleme/kobalt_blok.png" width="230" alt="Kobalt Blok"><br><b>Kobalt Blok</b><br><sub>Giant digits, blue block</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kobalt_blok.hwt"><b>⬇ Download</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/yorunge.png" width="260" alt="Yörünge"><br><b>Yörünge</b><br><sub>Planet horizon with an orbiting moon</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/yorunge.hwt"><b>⬇ Download</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/kokpit.png" width="260" alt="Kokpit"><br><b>Kokpit</b><br><sub>Three gauges, lots of data</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kokpit.hwt"><b>⬇ Download</b></a></td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top"><img src="onizleme/kokpit_gece.png" width="260" alt="Kokpit Gece"><br><b>Kokpit Gece</b><br><sub>Kokpit in softer night tones</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kokpit_gece.hwt"><b>⬇ Download</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/kobalt_blok.png" width="260" alt="Kobalt Blok"><br><b>Kobalt Blok</b><br><sub>Giant digits, blue block</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/kobalt_blok.hwt"><b>⬇ Download</b></a></td>
 </tr>
 </table>
 
@@ -63,7 +67,7 @@ Every face has a dimmed always-on version. These belong to the animated ones:
 
 ![Four steps: download a face, open App Manager in Gadgetbridge, tap Install, then press and hold the watch screen and pick the face](onizleme/adimlar_en.png)
 
-1. **Download.** Open this page on your phone and tap **Download** under a face. You get a file such as `girdap.hwt`.
+1. **Download.** Open this page on your phone and tap **Download** under a face. You get a file such as `girdap.hwt`. If you took the zip, unzip it first and install the faces one by one.
 2. **Open App Manager.** In Gadgetbridge, check that the watch is connected, then tap the App Manager icon under it.
 3. **Install.** Tap the **Install** button at the bottom right and choose the file. When the picture of the face appears, tap **Install** again. Most faces take 10-15 seconds, sometimes a minute or two. Keep the phone near the watch.
 4. **Select.** Press and hold the watch screen, swipe to the new face and tap it.
