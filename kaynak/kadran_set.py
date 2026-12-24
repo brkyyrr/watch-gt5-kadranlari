@@ -29,6 +29,7 @@ class Yapi:
                              (3, nokta(boy // 2, boy // 2)), (4, r), (5, w), (6, a[0]), (7, a[1]), (8, veri), (12, 0), (13, 1), (15, 1))))
     def hal(self, ims, x, y, veri): return lambda no: self._l(no, ims, x, y, veri)
     def bitir(self, ad):
+        ad = k.adi(ad)
         cfg = pb((1, pb((1, 0), (2, 0), (4, self.kapak), *self.arka)), (1, pb((1, 3), (2, 0), *self.kutular)),
                  (1, pb((1, 1), (2, 0), (4, b""), *self.oge)), (2, ad), (3, ad)); assert len(cfg) < 65536
         tablo, veri = b"", b"UUUU\x01\x00\x00\x01"
@@ -179,7 +180,7 @@ def yorunge(kapak, kucuk):
 KADRANLAR = {"pilot": ("Pilot", pilot), "saha": ("Saha", saha), "yorunge": ("Yörünge", yorunge)}
 
 def uret(kod):
-    ad, kur = KADRANLAR[kod]; dosya = kod + ".hwt"; siyah = Image.new("RGBA", (N, N), "black"); vitrin = kk.ornek(10, 9, 36, 24, 12, 4, 85, 72, 7204, 412, 9, 0)
+    ad, kur = KADRANLAR[kod]; kod, ad = k.kodu(kod, ad), k.adi(ad); dosya = kod + ".hwt"; siyah = Image.new("RGBA", (N, N), "black"); vitrin = kk.ornek(10, 9, 36, 24, 12, 4, 85, 72, 7204, 412, 9, 0)
     kapak = kk.benzet(kur(siyah, siyah.resize((250, 250))), vitrin)
     m = Image.new("L", (N * 2, N * 2), 0); ImageDraw.Draw(m).ellipse([0, 0, N * 2 - 1, N * 2 - 1], fill=255); m = m.resize((N, N), Image.LANCZOS)
     kapak.putalpha(m); ikili = kur(kapak, kapak.resize((250, 250), Image.LANCZOS))

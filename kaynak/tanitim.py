@@ -5,8 +5,11 @@ KOK = os.path.dirname(YOL); CIK = os.path.join(KOK, "onizleme"); D = 2
 KOYU, KART, CIZ, BEYAZ, GRI, VUR, TUR = "#0E1116", "#171C24", "#2A323E", "#F3F5F7", "#A3ADB8", "#FF9445", "#3FE0D0"
 def ft(boy, kalin=400):
     f = ImageFont.truetype(os.path.join(YOL, "yazi_tipi", "RobotoFlex-Regular.ttf"), boy * D); f.set_variation_by_axes([max(8, min(144, boy)), kalin, 0, 100] + [a["default"] for a in f.get_variation_axes()[4:]]); return f
+EN_KOD = dict(kobalt_blok="Kobalt Blok", kokpit_gece="Kokpit Gece", kasif="Kâşif", safak="Şafak", nabiz="Nabız", yorunge="Yörünge")
+def dilli(kod): return os.path.join("en", k.ADLAR[EN_KOD.get(kod, kod.capitalize())].lower().replace(" ", "_")) if INGILIZCE else kod
+INGILIZCE = False
 def kadran(kod, boy, aod=0, sn=36):
-    ikili = zipfile.ZipFile(os.path.join(KOK, "kadranlar", kod + ".hwt")).read("com.huawei.watchface"); im = kk.benzet(ikili, kk.ornek(10, 9, sn, 24, 12, 4, 85, 72, 7204, 412, 9, 0), aod)
+    ikili = zipfile.ZipFile(os.path.join(KOK, "kadranlar", dilli(kod) + ".hwt")).read("com.huawei.watchface"); im = kk.benzet(ikili, kk.ornek(10, 9, sn, 24, 12, 4, 85, 72, 7204, 412, 9, 0), aod)
     m = Image.new("L", (N * 3, N * 3), 0); ImageDraw.Draw(m).ellipse([3, 3, N * 3 - 4, N * 3 - 4], fill=255); im.putalpha(m.resize((N, N), Image.LANCZOS)); return im.resize((boy * D, boy * D), Image.LANCZOS)
 def saat(kod, boy, aod=0, sn=36):
     """Sade bir saat gövdesi içinde kadran; boy: ekran çapı"""
@@ -22,9 +25,9 @@ def satirlar(d, x, y, s, f, renk_, ara, anchor="ls"):
 def yaz(im, ad): im.convert("RGB").save(os.path.join(CIK, ad), optimize=True); print(ad, im.size)
 
 M = {"tr": dict(ek="", b1="Watch GT 5 için\n12 ücretsiz kadran", b2="Altısı hareketli. Hepsi Türkçe.\nReklam yok, kaynak kodu açık.",
-        ad=[("İndir", "Beğendiğin kadranın\nindirme bağlantısına dokun"), ("Uygulama Yöneticisi", "Gadgetbridge'de saatinin\naltındaki simgeye dokun"), ("Kur", "Kur'a dokun, indirdiğin\ndosyayı seç, yeniden Kur"), ("Saatte seç", "Ekrana uzun bas,\nkaydırıp kadranı bul")], indir="girdap.hwt", inen="İndirildi", saat="Saatim", bag="Bağlı", kur="Kur", uz="uzun bas"),
-     "en": dict(ek="_en", b1="12 free faces for\nthe Watch GT 5", b2="Six are animated. On-watch text is Turkish.\nNo ads, open source.",
-        ad=[("Download", "Tap the download link\nunder the face you like"), ("App Manager", "In Gadgetbridge, tap the\nicon under your watch"), ("Install", "Tap Install, pick the file,\nthen tap Install again"), ("Select", "Press and hold the screen,\nswipe to the new face")], indir="girdap.hwt", inen="Downloaded", saat="My watch", bag="Connected", kur="Install", uz="press and hold")}
+        ad=[("İndir", "Beğendiğin kadranın\nindirme bağlantısına dokun"), ("Uygulama Yöneticisi", "Gadgetbridge'de saatinin\naltındaki simgeye dokun"), ("Kur", "Kur'a dokun, indirdiğin\ndosyayı seç, yeniden Kur"), ("Saatte seç", "Ekrana uzun bas,\nkaydırıp kadranı bul")], indir="girdap.hwt", inen="İndirildi", saat="Saatim", bag="Bağlı", kur="Kur", uz="uzun bas", ad3="Girdap"),
+     "en": dict(ek="_en", b1="12 free faces for\nthe Watch GT 5", b2="Six are animated. English and Turkish.\nNo ads, open source.",
+        ad=[("Download", "Tap the download link\nunder the face you like"), ("App Manager", "In Gadgetbridge, tap the\nicon under your watch"), ("Install", "Tap Install, pick the file,\nthen tap Install again"), ("Select", "Press and hold the screen,\nswipe to the new face")], indir="vortex.hwt", inen="Downloaded", saat="My watch", bag="Connected", kur="Install", uz="press and hold", ad3="Vortex")}
 def kapak(m):
     im, d = zemin(1280, 480); x, y, r = izgara(1280 * D, 480 * D, 930 * D, 230 * D); g = np.exp(-(r / (420 * D)) ** 2)[..., None]; im.alpha_composite(resme(renk(KOYU) * (1 - g) + renk("#233047") * g, adim=1)); d = ImageDraw.Draw(im)
     satirlar(d, 56, 196, m["b1"], ft(46, 750), BEYAZ, 56); satirlar(d, 58, 308, m["b2"], ft(20, 400), GRI, 30)
@@ -51,7 +54,7 @@ def adimlar(m):
             d.ellipse(P(-22, 207, 22, 251), outline=VUR, width=2 * D)
             for j in range(2): d.rounded_rectangle(P(-64, 276 + j * 36, 64, 304 + j * 36), 9 * D, fill="#141A22")
         if i == 2:
-            orta(im, kadran("girdap", 112), cx, 194); d.text((cx * D, 270 * D), "Girdap", font=ft(16, 700), fill=BEYAZ, anchor="mm"); d.rounded_rectangle(P(-46, 292, 46, 328), 18 * D, fill=VUR); d.text((cx * D, 310 * D), m["kur"], font=ft(15, 750), fill="#1A1208", anchor="mm")
+            orta(im, kadran("girdap", 112), cx, 194); d.text((cx * D, 270 * D), m["ad3"], font=ft(16, 700), fill=BEYAZ, anchor="mm"); d.rounded_rectangle(P(-46, 292, 46, 328), 18 * D, fill=VUR); d.text((cx * D, 310 * D), m["kur"], font=ft(15, 750), fill="#1A1208", anchor="mm")
         if i == 3:
             for yy, k_ in ((92, -1), (290, 1)): d.polygon([((cx - 50) * D, (yy + (24 if k_ < 0 else 0)) * D), ((cx + 50) * D, (yy + (24 if k_ < 0 else 0)) * D), ((cx + 42) * D, (yy + (0 if k_ < 0 else 46)) * D), ((cx - 42) * D, (yy + (0 if k_ < 0 else 46)) * D)], fill="#2B313A")
             orta(im, saat("girdap", 172), cx, 204); ek = Image.new("RGBA", im.size); e = ImageDraw.Draw(ek)
@@ -61,10 +64,9 @@ def adimlar(m):
 def hep_acik():
     K = "meridyen kasif girdap safak nabiz poyraz".split(); im, d = zemin(1280, 236)
     for i, a in enumerate(K): orta(im, saat(a, 160, 1), 113 + i * 211, 118)
-    yaz(im, "hep_acik.png")
+    yaz(im, "hep_acik_en.png" if INGILIZCE else "hep_acik.png")
 def sade():
     for a in "pilot saha yorunge kokpit kokpit_gece kobalt_blok".split():
-        im, d = zemin(150, 150, "#17181A"); im.paste(kadran(a, 146).convert("RGB"), (4, 4), kadran(a, 146)); yaz(im, a + ".png")
+        im, d = zemin(150, 150, "#17181A"); im.paste(kadran(a, 146).convert("RGB"), (4, 4), kadran(a, 146)); yaz(im, dilli(a) + ".png")
 if __name__ == "__main__":
-    for m in M.values(): kapak(m); adimlar(m)
-    hep_acik(); sade()
+    for dil, m in M.items(): INGILIZCE = dil == "en"; kapak(m); adimlar(m); hep_acik(); sade()

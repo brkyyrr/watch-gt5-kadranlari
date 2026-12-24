@@ -7,6 +7,18 @@ import hwt_oku as oku
 AD, YAZAR, DOSYA = "Amber Dijital", "brkyyrr", "amber_dijital.hwt"
 N, S = 466, 4
 EN = .92                                         # yazi tipi genislik carpani
+
+# ---------- dil: DIL=en ortam degiskeni Ingilizce surumu uretir ----------
+DIL = os.environ.get("DIL", "tr")
+CEVIRI = dict(zip("""OCAK ŞUBAT MART NİSAN MAYIS HAZİRAN TEMMUZ AĞUSTOS EYLÜL EKİM KASIM ARALIK PAZARTESİ SALI ÇARŞAMBA PERŞEMBE CUMA CUMARTESİ PAZAR
+OCA ŞUB MAR NİS MAY HAZ TEM AĞU EYL EKİ KAS ARA PZT SAL ÇAR PER CUM CMT PAZ
+ADIM NABIZ KALORİ PİL SN ATIM/DK °C İST TAŞ CAİ RİO KİR""".split(), """JANUARY FEBRUARY MARCH APRIL MAY JUNE JULY AUGUST SEPTEMBER OCTOBER NOVEMBER DECEMBER MONDAY TUESDAY WEDNESDAY THURSDAY FRIDAY SATURDAY SUNDAY
+JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC MON TUE WED THU FRI SAT SUN
+STEPS HEART KCAL BAT SEC BPM ° IST TAS CAI RIO KIR""".split())); CEVIRI["PİL %"] = "BATT %"
+ADLAR = {"Meridyen": "Meridian", "Kâşif": "Explorer", "Girdap": "Vortex", "Şafak": "Dawn", "Nabız": "Pulse", "Poyraz": "Northeaster", "Pilot": "Pilot", "Saha": "Field",
+         "Yörünge": "Orbit", "Kokpit": "Cockpit", "Kokpit Gece": "Cockpit Night", "Kobalt Blok": "Cobalt Block"}
+def adi(ad): return ADLAR.get(ad, ad) if DIL == "en" else ad
+def kodu(kod, ad): return adi(ad).lower().replace(" ", "_") if DIL == "en" else kod
 AMBER, MINT, CORAL = "#FFB547", "#5FE0B7", "#FF6B5E"
 WHITE, GREY, TRACK = "#F4F1EA", "#8E8C87", "#24231F"
 AYLAR = "OCAK ŞUBAT MART NİSAN MAYIS HAZİRAN TEMMUZ AĞUSTOS EYLÜL EKİM KASIM ARALIK".split()
@@ -67,6 +79,7 @@ def kucult(im): return im.resize((im.width // S, im.height // S), Image.LANCZOS)
 
 def yazi(w, h, s, f, renk, sola=False):
     """Yaziyi buyuk harf yuksekligine gore w x h kutuya ortalar; tasarsa hata verir."""
+    if DIL == "en": s = CEVIRI.get(s, s)
     p = 40 * S                                   # tasmayi gorebilmek icin genis tuvalde ciz
     m = Image.new("L", (w * S + 2 * p, h * S + 2 * p), 0)
     y = h * S / 2 - f.getbbox("H", anchor="ls")[1] / 2

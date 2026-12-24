@@ -1,6 +1,7 @@
-"""Meridyen: kutuptan gorunen dunya, Istanbul'a gore saat farki halkasi ve dakikada bir tur atan uydu.
+"""Meridyen: kutuptan gorunen dunya, Istanbul'a (Ingilizcede UTC'ye) gore saat farki halkasi ve dakikada bir tur atan uydu.
 Harita dogru yondedir: dogudaki sehirler saat yonunun tersine dizilir. Farklar standart saate goredir (yaz saati katilmaz)."""
 from ortak import *
+UTC = k.DIL == "en"                              # Ingilizce surumde ust nokta Londra, farklar UTC'ye gore
 SEHIR = {0: "İST", 1: "DXB", 2: "TAŞ", 3: "DAC", 4: "BKK", 5: "SGP", 6: "TYO", 7: "SYD", 8: "NOU", 9: "AKL", 10: "APW", 11: "KİR",
          -1: "CAİ", -2: "BER", -3: "LON", -4: "PDL", -5: "NUK", -6: "RİO", -7: "SCL", -8: "NYC", -9: "MEX", -10: "DEN", -11: "LAX", -12: "ANC"}
 # Kiyilar elle, kabaca yazildi (boylam, enlem)
@@ -18,7 +19,7 @@ HAZAR = [(47, 45), (52, 46), (53, 41), (54, 37), (50, 37), (49, 41)]
 ISIK = [(29,41,1),(0,51,.7),(2,49,.6),(37,56,.7),(-74,41,.9),(-87,42,.5),(-118,34,.7),(140,36,.9),(121,31,.8),(116,40,.7),(77,28,.7),(73,19,.6),(55,25,.6),(31,30,.7),(3,6,.5),(-99,19,.6),(-47,-23,.5),(104,1,.6),(127,37,.6),(13,52,.5),(-4,40,.5),(100,14,.4),(69,41,.3),(-150,61,.3)]
 RM = 142
 def yer(b, e):
-    r = RM * (90 - e) / 132; a = math.radians(30 - b); return C + r * math.sin(a), C - r * math.cos(a)
+    r = RM * (90 - e) / 132; a = math.radians((0 if UTC else 30) - b); return C + r * math.sin(a), C - r * math.cos(a)
 def cokgen(p):
     o = []
     for (a, b), (c, d) in zip(p, p[1:] + p[:1]):
@@ -44,7 +45,7 @@ def kur(kapak, kucuk):
         for b, e, p in ISIK: q, w = yer(b, e); d.ellipse([(q - 1.3) * S, (w - 1.3) * S, (q + 1.3) * S, (w + 1.3) * S], fill="#FFD9A0")
     z.alpha_composite(ciz(N, N, ag)); fs, ff = font(17, 600, 88), font(13, 500, 90)
     for o, s in SEHIR.items():
-        ac = (-15 * o) % 360; ic = 90 < ac < 270; ana = o == 0
+        o += 3 if UTC else 0; ac = (-15 * o) % 360; ic = 90 < ac < 270; ana = o == 0
         egri_yazi(z, s, fs if not ana else font(18, 800, 92), AMBER if ana else BUZ if o % 3 == 0 else "#A9B8C0", ac, 214, ic); egri_yazi(z, "0" if ana else "%+d" % o, ff, AMBER if ana else MAVI if o > 0 else GRI, ac, 192, ic)
     y.zemin(z)
     def aod(d):

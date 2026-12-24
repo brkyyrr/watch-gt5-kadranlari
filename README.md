@@ -5,10 +5,12 @@
 <a href="#nasıl-yüklenir"><b>Nasıl yüklenir</b></a> ·
 <a href="#sık-sorulanlar"><b>Sık sorulanlar</b></a> ·
 <a href="https://github.com/brkyyrr/watch-gt5-kadranlari/releases/latest/download/kadranlar.zip"><b>⬇ Hepsini indir (zip)</b></a> ·
-<a href="README.en.md">English</a>
+<a href="README.en.md"><b>English</b></a>
 </p>
 
 Huawei Watch GT 5 (46 mm) için hazırlanmış, yazıları Türkçe on iki kadran. Beğendiğini indirip saatine kurabilir, istersen koddan kendi renklerinle yenisini üretebilirsin.
+
+*English faces and instructions: [README.en.md](README.en.md)*
 
 ## Başlamadan önce
 
@@ -161,7 +163,7 @@ pip install pillow numpy
 python kaynak/uret.py
 ```
 
-Bir dakikadan kısa sürede on iki kadranın hepsi `kaynak` klasöründe yeniden oluşur. Değişiklik yapmak için:
+İngilizce kadranlar için sonuna `en` ekle: `python kaynak/uret.py en`. Bir dakikadan kısa sürede on iki kadranın hepsi `kaynak` klasöründe yeniden oluşur. Değişiklik yapmak için:
 
 | Dosya | İçinde ne var |
 |---|---|

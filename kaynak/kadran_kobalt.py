@@ -7,6 +7,7 @@ import kadran_kokpit as kk
 from kadran_uret import pb, nokta, yazi, font, N
 
 AD, DOSYA, ONIZLEME = "Kobalt Blok", "kobalt_blok.hwt", "onizleme_kobalt.png"
+DOSYA, ONIZLEME, AD = k.kodu(DOSYA[:-4], AD) + ".hwt", "onizleme_%s.png" % k.kodu(ONIZLEME[9:-4], AD), k.adi(AD)
 KREM, BUZ, KOBALT, KOYU = "#F6F1E4", "#C9D4FF", "#2446E0", "#1A34AB"
 BLOK_X, ORTA = 284, 360                          # mavi blogun sol kenari, blok yazilarinin ortasi
 RX, RW, RH, SAAT_Y, DAK_Y = 70, 100, 150, 74, 242  # dev rakamlarin yeri ve kutusu

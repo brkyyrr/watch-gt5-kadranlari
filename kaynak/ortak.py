@@ -91,7 +91,7 @@ def pil_serit(y, x, yer, w, h, dolu, bos, aod=0): y.liste(kk.pil_cubuklari(w, h,
 
 # ---------- paket, denetim, onizleme ----------
 def uret(kod, ad, kur, vitrin_saat=(10, 9, 36)):
-    dosya = kod + ".hwt"; siyah = Image.new("RGBA", (N, N), "black"); vitrin = kk.ornek(*vitrin_saat, 24, 12, 4, 85, 72, 7204, 412, 9, 0)
+    kod, ad = k.kodu(kod, ad), k.adi(ad); dosya = kod + ".hwt"; siyah = Image.new("RGBA", (N, N), "black"); vitrin = kk.ornek(*vitrin_saat, 24, 12, 4, 85, 72, 7204, 412, 9, 0)
     kapak = kk.benzet(kur(siyah, siyah.resize((250, 250))), vitrin)
     m = Image.new("L", (N * 2, N * 2), 0); ImageDraw.Draw(m).ellipse([0, 0, N * 2 - 1, N * 2 - 1], fill=255); m = m.resize((N, N), Image.LANCZOS)
     kapak.putalpha(m); ikili = kur(kapak, kapak.resize((250, 250), Image.LANCZOS))
