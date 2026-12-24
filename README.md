@@ -29,7 +29,7 @@ Huawei Watch GT 5 (46 mm) için hazırlanmış, yazıları Türkçe on iki kadra
 
 <a href="https://github.com/brkyyrr/saat-koprusu"><img src="https://raw.githubusercontent.com/brkyyrr/saat-koprusu/main/onizleme/kapak.png" alt="Saat Köprüsü uygulaması: kadran listesi, günün özeti ve kadran ayrıntısı"></a>
 
-Bu kadranları Gadgetbridge ile de yükleyebilirsin. Watch GT 5 için hazırladığım **[Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu)** ise saatindeki kadranları resimleriyle gösterir, tek dokunuşla değiştirir; bildirimleri ve hava durumunu da saate taşır.
+Bu kadranları Gadgetbridge ile de yükleyebilirsin. Watch GT 5 için hazırladığım **[Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu)** ise saatindeki kadranları resimleriyle gösterir, yenilerini yükler; bildirimleri ve hava durumunu da saate taşır.
 
 - Türkçe ve İngilizce, ücretsiz, kodu açık
 - İnternet izni yok. Yaptığım testler ve bulduklarım: [güvenlik raporu](https://github.com/brkyyrr/saat-koprusu/blob/main/GUVENLIK.md)

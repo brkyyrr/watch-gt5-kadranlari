@@ -26,7 +26,7 @@ Twelve watch faces for the Huawei Watch GT 5 (46 mm), with day names, month name
 
 <a href="https://github.com/brkyyrr/saat-koprusu/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/brkyyrr/saat-koprusu/main/onizleme/kapak_en.png" alt="The Saat Köprüsü app: watch face list, today's summary and face details"></a>
 
-You can install these faces with Gadgetbridge. My own app for the Watch GT 5, **[Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu/blob/main/README.en.md)** ("Watch Bridge"), also shows the faces on your watch as pictures and switches them with one tap. It brings notifications and weather to the watch too.
+You can install these faces with Gadgetbridge. My own app for the Watch GT 5, **[Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu/blob/main/README.en.md)** ("Watch Bridge"), also installs them and shows the faces on your watch as pictures. It brings notifications and weather to the watch too.
 
 - In English and Turkish, free and open source
 - No internet permission. What I tested and what I found: [security report](https://github.com/brkyyrr/saat-koprusu/blob/main/SECURITY.md)
