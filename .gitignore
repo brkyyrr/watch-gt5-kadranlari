@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/kaynak/*.hwt
+/kaynak/*.png
+/kaynak/*.webp
+CLAUDE.md
+.claude/
