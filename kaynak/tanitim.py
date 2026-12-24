@@ -25,7 +25,7 @@ def satirlar(d, x, y, s, f, renk_, ara, anchor="ls"):
 def yaz(im, ad): im.convert("RGB").save(os.path.join(CIK, ad), optimize=True); print(ad, im.size)
 
 M = {"tr": dict(ek="", b1="Watch GT 5 için\n12 ücretsiz kadran", b2="Altısı hareketli. Hepsi Türkçe.\nReklam yok, kaynak kodu açık.",
-        ad=[("İndir", "Beğendiğin kadranın\nindirme bağlantısına dokun"), ("Uygulama Yöneticisi", "Gadgetbridge'de saatinin\naltındaki simgeye dokun"), ("Kur", "Kur'a dokun, indirdiğin\ndosyayı seç, yeniden Kur"), ("Saatte seç", "Ekrana uzun bas,\nkaydırıp kadranı bul")], indir="girdap.hwt", inen="İndirildi", saat="Saatim", bag="Bağlı", kur="Kur", uz="uzun bas", ad3="Girdap"),
+        ad=[("İndirin", "Seçtiğiniz kadranın\nindirme bağlantısına dokunun"), ("Uygulama Yöneticisi", "Gadgetbridge'de saatinizin\naltındaki simgeye dokunun"), ("Kurun", "Kur'a dokunun, dosyayı\nseçin, yeniden Kur'a dokunun"), ("Saatte seçin", "Ekrana uzun basın,\nkaydırıp kadranı bulun")], indir="girdap.hwt", inen="İndirildi", saat="Saatim", bag="Bağlı", kur="Kur", uz="uzun basın", ad3="Girdap"),
      "en": dict(ek="_en", b1="12 free faces for\nthe Watch GT 5", b2="Six are animated. English and Turkish.\nNo ads, open source.",
         ad=[("Download", "Tap the download link\nunder the face you like"), ("App Manager", "In Gadgetbridge, tap the\nicon under your watch"), ("Install", "Tap Install, pick the file,\nthen tap Install again"), ("Select", "Press and hold the screen,\nswipe to the new face")], indir="vortex.hwt", inen="Downloaded", saat="My watch", bag="Connected", kur="Install", uz="press and hold", ad3="Vortex")}
 def kapak(m):

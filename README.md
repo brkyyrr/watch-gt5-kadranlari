@@ -5,35 +5,33 @@
 <a href="#kadranları-yükleyen-uygulama-saat-köprüsü"><b>Uygulama</b></a> ·
 <a href="#nasıl-yüklenir"><b>Nasıl yüklenir</b></a> ·
 <a href="#sık-sorulanlar"><b>Sık sorulanlar</b></a> ·
-<a href="https://github.com/brkyyrr/watch-gt5-kadranlari/releases/latest/download/kadranlar.zip"><b>⬇ Hepsini indir (zip)</b></a> ·
+<a href="https://github.com/brkyyrr/watch-gt5-kadranlari/releases/latest/download/kadranlar.zip"><b>⬇ Tümünü indirin (zip)</b></a> ·
 <a href="README.en.md"><b>English</b></a>
 </p>
 
-Huawei Watch GT 5 (46 mm) için hazırlanmış, yazıları Türkçe on iki kadran. Beğendiğini indirip saatine kurabilir, istersen koddan kendi renklerinle yenisini üretebilirsin.
+Huawei Watch GT 5 (46 mm) için hazırlanmış, yazıları Türkçe on iki kadran. Kadranları indirip saatinize kurabilir, kaynak kodu düzenleyerek kendi tasarımınızı oluşturabilirsiniz.
 
 *English faces and instructions: [README.en.md](README.en.md)*
 
-## Başlamadan önce
+## Gereksinimler
 
-Şu üçü sende varsa devam et:
-
-| | Ne lazım | Nasıl bakarım |
+| | Gereksinim | Açıklama |
 |:---:|---|---|
-| ⌚ | **Huawei Watch GT 5, 46 mm** | Kadranlar bu saatte denendi |
+| ⌚ | **Huawei Watch GT 5, 46 mm** | Kadranlar bu saatte test edilmiştir |
 | 🔢 | **HarmonyOS 6.0** | Saatte **Ayarlar → Hakkında**. 6.1 ve sonrasında saat bu kadranları reddedebilir |
 | 📱 | **Android telefon ve Gadgetbridge ya da Saat Köprüsü** | Saati Huawei Health yerine yöneten ücretsiz, açık kaynaklı uygulamalar |
 
-> **Önemli:** Bu kadranlar Huawei Health'in mağazasında yok. Kurmak için saatin **Gadgetbridge**'e bağlı olması gerekir. Henüz bağlı değilse önce [şu bölüme](#gadgetbridgei-hiç-kullanmadım) bak.
+> **Önemli:** Bu kadranlar Huawei Health'in mağazasında yer almaz. Kurulum için saatinizin **Gadgetbridge** veya **Saat Köprüsü** uygulamasına bağlı olması gerekir. Gadgetbridge'i ilk kez kullanacaksanız önce [bağlantı bölümünü](#gadgetbridgee-bağlanma) inceleyin.
 
 ## Kadranları yükleyen uygulama: Saat Köprüsü
 
 <a href="https://github.com/brkyyrr/saat-koprusu"><img src="https://raw.githubusercontent.com/brkyyrr/saat-koprusu/main/onizleme/kapak.png" alt="Saat Köprüsü uygulaması: kadran listesi, günün özeti ve kadran ayrıntısı"></a>
 
-Bu kadranları Gadgetbridge ile de yükleyebilirsin. Watch GT 5 için hazırladığım **[Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu)** ise saatindeki kadranları resimleriyle gösterir, yenilerini yükler; bildirimleri ve hava durumunu da saate taşır.
+Kadranları Gadgetbridge ile yükleyebilirsiniz. Watch GT 5 için geliştirilen **[Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu)** uygulaması da kadranları yükler, saatinizdeki kadranları görselleriyle gösterir, bildirimleri ve hava durumunu saate iletir.
 
-- Türkçe ve İngilizce, ücretsiz, kodu açık
-- İnternet izni yok. Yaptığım testler ve bulduklarım: [güvenlik raporu](https://github.com/brkyyrr/saat-koprusu/blob/main/GUVENLIK.md)
-- [⬇ Uygulamayı indir](https://github.com/brkyyrr/saat-koprusu/releases/latest)
+- Türkçe ve İngilizce, ücretsiz ve açık kaynak
+- İnternet izni yok. Testler ve bulgular: [güvenlik raporu](https://github.com/brkyyrr/saat-koprusu/blob/main/GUVENLIK.md)
+- [⬇ Uygulamayı indirin](https://github.com/brkyyrr/saat-koprusu/releases/latest)
 
 ## Hareketli kadranlar
 
@@ -47,12 +45,12 @@ Bu kadranları Gadgetbridge ile de yükleyebilirsin. Watch GT 5 için hazırlad�
 <td align="center" width="50%" valign="top"><img src="onizleme/safak.webp" width="260" alt="Şafak"><br><b>Şafak</b><br><sub>Karlı dağda gün doğumu. Göl parıldar, kuşlar geçer.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/safak.hwt"><b>⬇ İndir</b></a></td>
 </tr>
 <tr>
-<td align="center" width="50%" valign="top"><img src="onizleme/nabiz.webp" width="260" alt="Nabız"><br><b>Nabız</b><br><sub>Atan kristal kalp ve akan nabız çizgisi. Ölçülen nabzın altta büyük yazar.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/nabiz.hwt"><b>⬇ İndir</b></a></td>
+<td align="center" width="50%" valign="top"><img src="onizleme/nabiz.webp" width="260" alt="Nabız"><br><b>Nabız</b><br><sub>Atan kristal kalp ve akan nabız çizgisi. Ölçülen nabız altta büyük rakamlarla gösterilir.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/nabiz.hwt"><b>⬇ İndir</b></a></td>
 <td align="center" width="50%" valign="top"><img src="onizleme/poyraz.webp" width="260" alt="Poyraz"><br><b>Poyraz</b><br><sub>On iki kenarlı çerçeve, geniş ibreler ve esen rüzgâr.</sub><br><br><a href="https://github.com/brkyyrr/watch-gt5-kadranlari/raw/main/kadranlar/poyraz.hwt"><b>⬇ İndir</b></a></td>
 </tr>
 </table>
 
-Görseller hareketin nasıl olduğunu gösterir; saatte görüntü saniyede bir ilerler, video gibi akmaz.
+Görseller hareketi temsil eder; saatte görüntü saniyede bir yenilenir, video gibi akmaz.
 
 ## Sade kadranlar
 
@@ -73,99 +71,99 @@ Görseller hareketin nasıl olduğunu gösterir; saatte görüntü saniyede bir 
 
 ## Hep açık ekran
 
-Kolunu indirdiğinde ekran kapanmıyorsa kadranlar pili ve gözü yormayan, kısık bir görünüme geçer. Hareketli olanlarınki şöyle:
+Hep açık ekran özelliği etkinse kadranlar, kolunuzu indirdiğinizde daha az ışık yayan sade bir görünüme geçer. Hareketli kadranların bu görünümü:
 
 ![Hareketli altı kadranın hep açık ekranları](onizleme/hep_acik.png)
 
 ## Nasıl yüklenir
 
-![Dört adım: kadranı indir, Gadgetbridge'de Uygulama Yöneticisi'ni aç, Kur'a dokun, saatte ekrana uzun basıp kadranı seç](onizleme/adimlar.png)
+![Dört adım: kadranı indirin, Gadgetbridge'de Uygulama Yöneticisi'ni açın, Kur'a dokunun, saatte ekrana uzun basıp kadranı seçin](onizleme/adimlar.png)
 
-1. **İndir.** Bu sayfayı telefonunda aç ve beğendiğin kadranın altındaki **İndir**'e dokun. Telefonuna `girdap.hwt` gibi bir dosya iner. Zip'i indirdiysen önce aç, kadranları tek tek kur.
-2. **Uygulama Yöneticisi'ni aç.** Gadgetbridge'de saatinin bağlı olduğunu gör, altındaki **Uygulama Yöneticisi** simgesine dokun.
-3. **Kur.** Sağ alttaki **Kur** düğmesine dokun, indirdiğin dosyayı seç. Kadranın resmi gelince bir kez daha **Kur**'a dokun. Çoğu kadran 10-15 saniyede geçer, bazen bir iki dakika sürer; bu sırada telefonu saatten uzaklaştırma.
-4. **Saatte seç.** Saatin ekranına uzun bas, yana kaydırıp yeni kadranı bul ve dokun.
+1. **Kadranı indirin.** Bu sayfayı telefonunuzda açın ve seçtiğiniz kadranın altındaki **İndir** bağlantısına dokunun. Telefonunuza `girdap.hwt` gibi bir dosya iner. Zip dosyasını indirdiyseniz önce açın, ardından kadranları tek tek kurun.
+2. **Uygulama Yöneticisi'ni açın.** Gadgetbridge'de saatinizin bağlı olduğunu kontrol edin ve altındaki **Uygulama Yöneticisi** simgesine dokunun.
+3. **Kurulumu başlatın.** Sağ alttaki **Kur** düğmesine dokunup indirdiğiniz dosyayı seçin. Kadranın görseli göründüğünde yeniden **Kur** düğmesine dokunun. Aktarım çoğu kadranda 10-15 saniye, bazen bir iki dakika sürer; bu sırada telefonu saatin yakınında tutun.
+4. **Kadranı saatte seçin.** Saatin ekranına uzun basın, yana kaydırarak yeni kadranı bulun ve üzerine dokunun.
 
-## Gadgetbridge'i hiç kullanmadım
+## Gadgetbridge'e bağlanma
 
-[Gadgetbridge](https://gadgetbridge.org), akıllı saatleri üreticinin uygulaması olmadan kullanmanı sağlar. Bağlamadan önce bil:
+[Gadgetbridge](https://gadgetbridge.org), akıllı saatleri üreticinin uygulaması olmadan kullanmanızı sağlar. Bağlantı kurmadan önce:
 
-- Saat aynı anda tek uygulamaya bağlanır. Gadgetbridge'i kullanırken **Huawei Health saatle çalışmaz**.
-- Huawei Health'teki geçmiş verilerin Gadgetbridge'e kendiliğinden taşınmaz.
+- Saat aynı anda tek uygulamaya bağlanır. Gadgetbridge kullanılırken **Huawei Health saatle çalışmaz**.
+- Huawei Health'teki geçmiş verileriniz Gadgetbridge'e otomatik olarak aktarılmaz.
 
-**Bağlamak için:**
+**Bağlantı adımları:**
 
-1. Gadgetbridge'i [F-Droid](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge/) üzerinden kur.
-2. Saatin daha önce Huawei Health'e bağlandıysa iki yolun var:
-   - **Sıfırlamadan:** Huawei hesabının 17 haneli numarasını Gadgetbridge'e "Auth key" olarak girersin. Bu yolda saatin eşleşmesini Huawei Health'ten **silme**, yalnız uygulamanın izinlerini kapat ya da uygulamayı kaldır.
-   - **Sıfırlayarak:** Saati fabrika ayarlarına döndürüp yeni saat gibi eklersin. Saatteki veriler silinir.
-3. Ayrıntılı adımlar için [Gadgetbridge'in Huawei eşleştirme rehberini](https://gadgetbridge.org/basics/pairing/huawei-honor-pairing/) (İngilizce) izle.
+1. Gadgetbridge'i [F-Droid](https://f-droid.org/packages/nodomain.freeyourgadget.gadgetbridge/) üzerinden kurun.
+2. Saatiniz daha önce Huawei Health'e bağlandıysa iki yöntemden birini seçin:
+   - **Sıfırlamadan:** Huawei hesabınızın 17 haneli numarasını Gadgetbridge'e "Auth key" olarak girin. Bu yöntemde saatin eşleşmesini Huawei Health'ten **silmeyin**; yalnız uygulamanın izinlerini kapatın veya uygulamayı kaldırın.
+   - **Sıfırlayarak:** Saati fabrika ayarlarına döndürüp yeni bir saat olarak ekleyin. Bu işlem saatteki verileri siler.
+3. Ayrıntılı adımlar için [Gadgetbridge'in Huawei eşleştirme rehberini](https://gadgetbridge.org/basics/pairing/huawei-honor-pairing/) (İngilizce) izleyin.
 
-> **Dikkat:** 17 haneli numara hesabına aittir. Kimseyle paylaşma, burada açtığın bir konuya da yazma.
+> **Dikkat:** 17 haneli numara hesabınıza aittir. Bu numarayı kimseyle paylaşmayın ve bu sayfada açtığınız konulara yazmayın.
 
 ## Sık sorulanlar
 
 <details>
-<summary><b>Kadran yüklenmiyor, ne yapayım?</b></summary>
+<summary><b>Kadran yüklenmiyorsa ne yapabilirim?</b></summary>
 <br>
 
-- Gadgetbridge'de saatin **Bağlı** yazdığından emin ol.
-- Saatin sürümüne bak. HarmonyOS 6.1 ve sonrasında saat, Huawei imzası taşımayan kadranları reddedebilir. Bunun bilinen bir çözümü yok.
-- Telefonu saate yaklaştırıp yeniden dene.
+- Gadgetbridge'de saatin **Bağlı** olarak göründüğünden emin olun.
+- Saatin yazılım sürümünü kontrol edin. HarmonyOS 6.1 ve sonrasında saat, Huawei imzası taşımayan kadranları reddedebilir. Bunun bilinen bir çözümü yok.
+- Telefonu saate yaklaştırıp yeniden deneyin.
 </details>
 
 <details>
 <summary><b>GT 5 Pro, GT 4 veya 41 mm modelde çalışır mı?</b></summary>
 <br>
 
-Denenmedi. Kadranlar 466×466 piksel ekran için çizildi. Ekranı aynı boyutta olan saatlerde çalışabilir, farklı boyuttakilerde düzgün görünmez. Denersen sonucu [buraya yaz](https://github.com/brkyyrr/watch-gt5-kadranlari/issues), listeye ekleyelim.
+Bu modellerde test edilmemiştir. Kadranlar 466×466 piksel ekran için çizildi. Ekranı aynı boyutta olan saatlerde çalışabilir, farklı boyuttakilerde düzgün görünmez. Denemeniz durumunda sonucu [sorun sayfasından](https://github.com/brkyyrr/watch-gt5-kadranlari/issues) paylaşabilirsiniz.
 </details>
 
 <details>
-<summary><b>iPhone ile olur mu?</b></summary>
+<summary><b>iPhone destekleniyor mu?</b></summary>
 <br>
 
 Hayır. Gadgetbridge yalnız Android'de çalışır.
 </details>
 
 <details>
-<summary><b>Pili çabuk bitirir mi?</b></summary>
+<summary><b>Pil süresini nasıl etkiler?</b></summary>
 <br>
 
-Ölçülmedi. Hareketli kadranlar ekranı her saniye yenilediği için sade olanlardan daha çok harcayabilir. Pil önceliğinse Pilot veya Saha'yı dene.
+Bu konuda ölçüm yapılmamıştır. Hareketli kadranlar ekranı her saniye yenilediği için sade olanlardan daha çok harcayabilir. Pil süresi önceliğinizse Pilot veya Saha kadranını tercih edebilirsiniz.
 </details>
 
 <details>
-<summary><b>Kalp gerçekten nabzımla mı atıyor?</b></summary>
+<summary><b>Kalp animasyonu gerçek nabzı mı gösteriyor?</b></summary>
 <br>
 
-Hayır. Kalp ve çizgi süslemedir, saniyede bir ilerler. Ölçülen nabzın rakamla yazar. Tıbbi amaçla kullanma.
+Hayır. Kalp ve çizgi yalnız görsel ögedir. Ölçülen nabız rakamla gösterilir. Tıbbi amaçla kullanılmamalıdır.
 </details>
 
 <details>
 <summary><b>Hava durumu neden boş?</b></summary>
 <br>
 
-Hava bilgisini saate telefon gönderir. Gadgetbridge bunu kendi başına çekmez, yanında [desteklenen bir hava durumu uygulaması](https://gadgetbridge.org/basics/features/weather/) ister.
+Hava durumu bilgisi saate telefondan iletilir. Gadgetbridge bu bilgiyi kendisi almaz; [desteklenen bir hava durumu uygulaması](https://gadgetbridge.org/basics/features/weather/) gerektirir.
 </details>
 
 <details>
-<summary><b>Meridyen'deki saat farkı yazın neden bir saat şaşıyor?</b></summary>
+<summary><b>Meridyen'deki saat farkı yazın neden bir saat farklı?</b></summary>
 <br>
 
-Farklar standart saate göre yazıldı. Londra, Berlin, New York gibi yaz saati uygulayan şehirlerde yazın bir saat değişir.
+Saat farkları standart saate göre hazırlanmıştır. Londra, Berlin, New York gibi yaz saati uygulayan şehirlerde fark yaz aylarında bir saat değişir.
 </details>
 
 <details>
 <summary><b>Kadranı nasıl silerim?</b></summary>
 <br>
 
-Saatte ekrana uzun bas, kadranı bul ve silme simgesine dokun. Gadgetbridge'deki Uygulama Yöneticisi'nden de silebilirsin.
+Saatin ekranına uzun basın, kadranı bulun ve silme simgesine dokunun. Kadranı Gadgetbridge'deki Uygulama Yöneticisi'nden de silebilirsiniz.
 </details>
 
-## Kendi kadranını yap
+## Kendi kadranınızı oluşturun
 
-Bilgisayarında [Python](https://www.python.org/downloads/) kuruluysa:
+Bilgisayarınızda [Python](https://www.python.org/downloads/) kurulu olmalıdır:
 
 ```
 git clone https://github.com/brkyyrr/watch-gt5-kadranlari
@@ -174,9 +172,9 @@ pip install pillow numpy
 python kaynak/uret.py
 ```
 
-İngilizce kadranlar için sonuna `en` ekle: `python kaynak/uret.py en`. Bir dakikadan kısa sürede on iki kadranın hepsi `kaynak` klasöründe yeniden oluşur. Değişiklik yapmak için:
+İngilizce kadranlar için komutun sonuna `en` ekleyin: `python kaynak/uret.py en`. Bir dakikadan kısa sürede on iki kadranın hepsi `kaynak` klasöründe yeniden oluşur. Değişiklik yapmak için:
 
-| Dosya | İçinde ne var |
+| Dosya | İçerik |
 |---|---|
 | `kadran_hareketli.py` | Kâşif, Girdap, Şafak, Nabız, Poyraz. Her kadranın renkleri kendi bölümünün ilk satırlarındadır |
 | `kadran_meridyen.py` | Meridyen ve şehir listesi |
@@ -185,11 +183,11 @@ python kaynak/uret.py
 | `kadran_uret.py` | `.hwt` dosyasını yazan bölüm |
 | `hwt_oku.py` | Var olan bir `.hwt` dosyasının içini gösterir |
 
-Örneğin yalnız Girdap'ı yeniden üretmek için `kaynak` klasöründe `python kadran_hareketli.py girdap` yaz. Sonuç `onizleme_girdap.png` dosyasında görünür; sığmayan yazı olursa program uyarır.
+Örneğin yalnız Girdap'ı yeniden üretmek için `kaynak` klasöründe `python kadran_hareketli.py girdap` komutunu çalıştırın. Sonuç `onizleme_girdap.png` dosyasında görünür; metin sığmazsa program uyarı verir.
 
 ## Lisans ve teşekkür
 
-Kadranlar ve kod [MIT](LICENSE) lisanslıdır: kullanabilir, değiştirebilir, paylaşabilirsin. Bütün çizimler bu depodaki kodla üretilir; fotoğraf, logo veya başka bir kadrandan alınmış parça yoktur.
+Kadranlar ve kod [MIT](LICENSE) lisanslıdır: kullanabilir, değiştirebilir ve paylaşabilirsiniz. Bütün çizimler bu depodaki kodla üretilir; fotoğraf, logo veya başka bir kadrandan alınmış parça yoktur.
 
 - Yazı tipi: [Roboto Flex](https://github.com/googlefonts/roboto-flex), [SIL Open Font License 1.1](kaynak/yazi_tipi/OFL.txt)
 - Dosya biçimi için yararlanılan çalışma: [huawei-watchface-research](https://github.com/Zenythos/huawei-watchface-research)

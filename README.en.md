@@ -17,7 +17,7 @@ Twelve watch faces for the Huawei Watch GT 5 (46 mm), with day names, month name
 |:---:|---|---|
 | ⌚ | **Huawei Watch GT 5, 46 mm** | The faces were tested on this watch |
 | 🔢 | **HarmonyOS 6.0** | Check **Settings → About** on the watch. From 6.1 on, the watch may reject these faces |
-| 📱 | **An Android phone with Gadgetbridge** | A free, open-source app that manages the watch instead of Huawei Health |
+| 📱 | **An Android phone with Gadgetbridge or Saat Köprüsü** | Free, open-source apps that manage the watch instead of Huawei Health |
 
 > [!IMPORTANT]
 > These faces are not in the Huawei Health store. Your watch has to be connected to **Gadgetbridge**. If it isn't yet, [start here](#new-to-gadgetbridge).
@@ -26,10 +26,10 @@ Twelve watch faces for the Huawei Watch GT 5 (46 mm), with day names, month name
 
 <a href="https://github.com/brkyyrr/saat-koprusu/blob/main/README.en.md"><img src="https://raw.githubusercontent.com/brkyyrr/saat-koprusu/main/onizleme/kapak_en.png" alt="The Saat Köprüsü app: watch face list, today's summary and face details"></a>
 
-You can install these faces with Gadgetbridge. My own app for the Watch GT 5, **[Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu/blob/main/README.en.md)** ("Watch Bridge"), also installs them and shows the faces on your watch as pictures. It brings notifications and weather to the watch too.
+You can install these faces with Gadgetbridge. An app developed for the Watch GT 5, **[Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu/blob/main/README.en.md)** ("Watch Bridge"), also installs them and shows the faces on your watch as pictures. It brings notifications and weather to the watch too.
 
 - In English and Turkish, free and open source
-- No internet permission. What I tested and what I found: [security report](https://github.com/brkyyrr/saat-koprusu/blob/main/SECURITY.md)
+- No internet permission. Tests and findings: [security report](https://github.com/brkyyrr/saat-koprusu/blob/main/SECURITY.md)
 - [⬇ Download the app](https://github.com/brkyyrr/saat-koprusu/releases/latest)
 
 ## Animated faces
@@ -92,17 +92,17 @@ Every face has a dimmed always-on version. These belong to the animated ones:
 3. Follow [Gadgetbridge's Huawei pairing guide](https://gadgetbridge.org/basics/pairing/huawei-honor-pairing/) for the details.
 
 > [!WARNING]
-> The 17-digit number belongs to your account. Don't share it or post it in an issue here.
+> The 17-digit number belongs to your account. Do not share it or post it in an issue here.
 
 ## Questions
 
-**The face won't install.** Check that Gadgetbridge shows the watch as connected, and check the watch's version: from HarmonyOS 6.1 on, faces without Huawei's signature may be rejected, and there is no known way around that.
+**Why won't the face install?** Check that Gadgetbridge shows the watch as connected, and check the watch's version: from HarmonyOS 6.1 on, faces without Huawei's signature may be rejected, and there is no known way around that.
 
-**Does it work on the GT 5 Pro, GT 4 or 41 mm models?** Not tested. The faces are drawn for a 466×466 screen. If you try one, please [tell us how it went](https://github.com/brkyyrr/watch-gt5-kadranlari/issues).
+**Does it work on the GT 5 Pro, GT 4 or 41 mm models?** Not tested. The faces are drawn for a 466×466 screen. If you try one, please [share the result](https://github.com/brkyyrr/watch-gt5-kadranlari/issues).
 
-**iPhone?** No, Gadgetbridge is Android only.
+**Is iPhone supported?** No. Gadgetbridge is available only on Android.
 
-**Battery life?** Not measured. Animated faces redraw every second, so they may use more power than the simple ones.
+**How do the faces affect battery life?** This was not measured. Animated faces redraw every second, so they may use more power than the simple ones.
 
 **Does the heart beat at my real heart rate?** No, it is decoration. Your measured rate is the number. Not for medical use.
 
@@ -112,7 +112,7 @@ Every face has a dimmed always-on version. These belong to the animated ones:
 
 **How do I remove a face?** Press and hold the watch screen, find the face and tap the delete icon, or delete it from App Manager in Gadgetbridge.
 
-**No weather?** The phone sends the weather, and Gadgetbridge needs a [supported weather app](https://gadgetbridge.org/basics/features/weather/) for that.
+**Why is the weather empty?** The phone sends the weather, and Gadgetbridge needs a [supported weather app](https://gadgetbridge.org/basics/features/weather/) for that.
 
 ## Make your own
 
