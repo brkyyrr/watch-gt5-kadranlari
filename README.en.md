@@ -21,6 +21,8 @@ Twelve watch faces for the Huawei Watch GT 5 (46 mm), with day names, month name
 > [!IMPORTANT]
 > These faces are not in the Huawei Health store. Your watch has to be connected to **Gadgetbridge**. If it isn't yet, [start here](#new-to-gadgetbridge).
 
+> **Another option:** my own app [Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu/blob/main/README.en.md) installs these faces too and shows them as pictures. It is a simplified Gadgetbridge for the Watch GT 5 with no internet permission. Its screens are in Turkish.
+
 ## Animated faces
 
 <table>

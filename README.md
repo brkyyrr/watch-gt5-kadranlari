@@ -24,6 +24,8 @@ Huawei Watch GT 5 (46 mm) için hazırlanmış, yazıları Türkçe on iki kadra
 
 > **Önemli:** Bu kadranlar Huawei Health'in mağazasında yok. Kurmak için saatin **Gadgetbridge**'e bağlı olması gerekir. Henüz bağlı değilse önce [şu bölüme](#gadgetbridgei-hiç-kullanmadım) bak.
 
+> **Daha kolay yolu:** Kadranları resimleriyle gösteren kendi uygulamam [Saat Köprüsü](https://github.com/brkyyrr/saat-koprusu) da bunları yükler. Gadgetbridge'in Watch GT 5 için sadeleştirilmiş, internet izni olmayan Türkçe halidir.
+
 ## Hareketli kadranlar
 
 <table>
